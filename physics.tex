@@ -1,0 +1,272 @@
+\documentclass[zihao=-4]{ctexart}
+\usepackage{multirow}
+\usepackage{amsmath}          % \text 等数学文本命令，比 amstext 完整
+\usepackage[top=2cm,bottom=2cm,left=1cm,right=1cm,a4paper]{geometry}
+\usepackage{float}
+\usepackage{caption}
+
+\begin{document}
+
+    \section{非电学公式、关系式}
+        \begin{table}[H]
+            \centering
+            \renewcommand{\arraystretch}{1.35}
+            \begin{tabular}{|c|c|c|c|}
+            \hline
+            %表头
+            \multicolumn{2}{|c|}{板块} & 公式 & 备注 \\
+            \hline
+            %机械运动(八上)
+            \multicolumn{2}{|c|}{\multirow{3}{*}{机械运动}} & $v = \frac{s}{t}$ & \multirow{3}{*}{匀速直线运动} \\
+            \cline{3-3}
+            \multicolumn{2}{|c|}{} & $s = vt$ &  \\
+            \cline{3-3}
+            \multicolumn{2}{|c|}{} & $t = \frac{s}{v}$ &  \\
+            \hline
+            %密度(八上)
+            \multicolumn{2}{|c|}{\multirow{3}{*}{密度}} & $\rho = \frac{m}{V}$ & \\
+            \cline{3-3}
+            \multicolumn{2}{|c|}{} & $m = \rho V$ &  \\
+            \cline{3-3}
+            \multicolumn{2}{|c|}{} & $V = \frac{m}{\rho}$ &  \\
+            \hline
+            %力学(八下)
+            %重力
+            \multicolumn{2}{|c|}{\multirow{3}{*}{重力}} & $G = mg$ & \multirow{3}{*}{初中物理题，常取 $g = 10$ N/kg} \\
+            \cline{3-3}
+            \multicolumn{2}{|c|}{} & $m = \frac{G}{g}$ &  \\
+            \cline{3-3}
+            \multicolumn{2}{|c|}{} & $g = \frac{G}{m}$ &  \\
+            \hline
+            %摩擦力
+            \multicolumn{2}{|c|}{\multirow{2}{*}{摩擦力}} & $f = F$ & 此时，物体处于水平状态且进行匀速直线运动 \\
+            \cline{3-4}
+            \multicolumn{2}{|c|}{} & $f \neq F$ & 此时，物体不满足以上状态的任意一种 \\
+            \hline
+            %压强
+            \multicolumn{2}{|c|}{\multirow{3}{*}{压强}} & $p = \frac{F}{S}$ & 压强的定义式 \\
+            \cline{3-4}
+            \multicolumn{2}{|c|}{} & $p = \rho gh$ & 液体/气体压强公式（物体是粗细均匀的柱体也可以使用） \\
+            \cline{3-4}
+            \multicolumn{2}{|c|}{} & $F = pS$ & 鸭梨山大（bushi）\\
+            \hline
+            %浮力
+            \multicolumn{2}{|c|}{\multirow{4}{*}{浮力}} & $F_{\text{浮}} = G - F_{\text{拉}}$ & 称重法，实验题常用 \\
+            \cline{3-4}
+            \multicolumn{2}{|c|}{} & $F_{\text{浮}} = F_{\text{向上}} - F_{\text{向下}}$ & 压力差法，解释了浮力形成的原因 \\
+            \cline{3-4}
+            \multicolumn{2}{|c|}{} & $F_{\text{浮}} = G_{\text{排}} = \rho_{\text{液}} g V_{\text{排}}$ & 阿基米德原理，浮力公式 \\
+            \cline{3-4}
+            \multicolumn{2}{|c|}{} & $F_{\text{浮}} = G$ & 平衡法，物体漂浮或悬浮时浮力等于重力 \\
+            \hline
+            \multicolumn{2}{|c|}{\multirow{3}{*}{功与功率}} & $W = Fs$ & \\
+            \cline{3-3}
+            \multicolumn{2}{|c|}{} & $s = \frac{W}{F}$ & \\
+            \cline{3-3}
+            \multicolumn{2}{|c|}{} & $F = \frac{W}{s}$ & \\
+            \hline
+            \end{tabular}
+        \end{table}
+
+        \begin{table}[H]
+            \centering
+            \renewcommand{\arraystretch}{1.5}
+            \begin{tabular}{|c|c|c|c|}
+            \hline
+            %表头
+            \multicolumn{2}{|c|}{板块} & 公式 & 备注 \\
+            \hline
+            %功与功率
+            \multicolumn{2}{|c|}{\multirow{4}{*}{功与功率}} & $P = \frac{W}{t}$ & 功率的定义式 \\
+            \cline{3-4}
+            \multicolumn{2}{|c|}{} & $W = Pt$ & \\
+            \cline{3-3}
+            \multicolumn{2}{|c|}{} & $t = \frac{W}{P}$ & \\
+            \cline{3-4}
+            \multicolumn{2}{|c|}{} & $P = Fv$ & 功率公式，适用于匀速直线运动 \\
+            \hline
+            %简单机械
+            %杠杆
+            \multirow{7}{*}{简单机械} & 杠杆 & $F_1 l_1 = F_2 l_2$ & 前后单位需一致 \\
+            \cline{2-4}
+            %动滑轮
+            & \multirow{3}{*}{动滑轮} & $F = \frac{1}{2} ( G + G_{\text{动}} )$ & 不计绳重和摩擦 \\
+            \cline{3-4}
+            & & $s = 2h$ &  \\
+            \cline{3-3}
+            & & $v_{\text{绳}} = 2v_{\text{物}}$ &  \\
+            \cline{2-4}
+            %滑轮组
+            & \multirow{3}{*}{滑轮组} & $F = \frac{1}{n} ( G + G_{\text{动}} )$ & 不计绳重和摩擦 \\
+            \cline{3-4}
+            & & $s = nh$ &  \\
+            \cline{3-3}
+            & & $v_{\text{绳}} = nv_{\text{物}}$ &  \\
+            \hline
+            %机械效率
+            %一般
+            \multirow{6}{*}{机械效率} & \multirow{2}{*}{一般} & $W_{\text{总}}=W_{\text{有}}+W_{\text{额}}$ &  \\
+            \cline{3-4}
+            & & $\eta = \frac {W_{\text{有}}} {W_{\text{总}}} = \frac {W_{\text{有}}} {W_{\text{有}}+W_{\text{额}}} $ & $ \eta < 1 $ \\
+            \cline{2-4}
+            %动滑轮
+            & \multirow{2}{*}{动滑轮} & $\eta = \frac {Gh} {Fs} = \frac {G} {2F} $ &  \\
+            \cline{3-4}
+            & & $\eta = \frac {G} {G + G_{\text{动}}} $ & 不计绳重和摩擦 \\
+            \cline{2-4}
+            %滑轮组
+            & \multirow{2}{*}{滑轮组} & $\eta = \frac {Gh} {Fs} = \frac {G} {nF} $ &  \\
+            \cline{3-4}
+            & & $\eta = \frac {G} {G + G_{\text{动}}} $ & 不计绳重和摩擦 \\
+            \hline
+            %热学
+            \multicolumn{2}{|c|}{\multirow{7}{*}{热学}} & $Q = cm\Delta t$ &  \\
+            \cline{3-3}
+            \multicolumn{2}{|c|}{} & $m = \frac{Q}{c\Delta t}$ &  \\
+            \cline{3-3}
+            \multicolumn{2}{|c|}{} & $\Delta t = \frac{Q}{cm}$ &  \\
+            \cline{3-3}
+            \multicolumn{2}{|c|}{} & $q = \frac{Q}{m}$ or $q = \frac{Q}{V}$ &  \\
+            \cline{3-3}
+            \multicolumn{2}{|c|}{} & $m = \frac{Q}{q}$ or $V = \frac{Q}{q}$ &  \\
+            \cline{3-3}
+            \multicolumn{2}{|c|}{} & $Q = mq$ or $Q = qV$ &  \\
+            \cline{3-3}
+            \multicolumn{2}{|c|}{} & $\eta = \frac{Q_{\text{吸}}}{Q_{\text{放}}}$ &  \\
+            \hline
+            \end{tabular}
+        \end{table}
+
+    \section{电学公式、关系式}
+        \begin{table}[H]
+            \centering
+            \renewcommand{\arraystretch}{1.35}
+           \begin{tabular}{|c|c|c|c|}
+            \hline
+            %表头
+            \multicolumn{2}{|c|}{板块} & 公式 & 备注 \\
+            \hline
+            %电学
+                %欧姆定律
+                \multirow{13}{*}{电学} & \multirow{3}{*}{欧姆定律} & $U = IR$ & \multirow{3}{*}{仅适用于纯电阻电路} \\
+                \cline{3-3}
+                 & & $I = \frac{U}{R}$ &  \\
+                \cline{3-3}
+                 & & $R = \frac{U}{I}$ &  \\
+                \cline{2-4}
+                %电功
+                 & \multirow{4}{*}{电功} & $W = UIt$ & \\
+                \cline{3-3}
+                 & & $W = Pt$ & \\
+                \cline{3-4}
+                 & & $W = \frac{U^2}{R}t$ & \multirow{2}{*}{仅适用于纯电阻电路}\\
+                \cline{3-3}
+                 & & $W = I^2Rt$ & \\
+                \cline{2-4}
+                %电功率
+                 & \multirow{6}{*}{电功率}& $P = UI$ &  \\
+                \cline{3-3}
+                 & & $P = \frac{W}{t}$ & \\
+                \cline{3-3}
+                 & & $I = \frac{P}{U}$ &  \\
+                \cline{3-4} 
+                 & & $P = \frac{U^2}{R}$ & \multirow{3}{*}{仅适用于纯电阻电路} \\
+                \cline{3-3}
+                 & & $P = I^2R $ & \\
+                \cline{3-3}
+                 & & $R = \frac{U^2}{P}$ & \\
+                \cline{2-4}
+                %电热
+                & \multirow{3}{*}{电热} & $Q = I^2Rt$ &  \\
+                \cline{3-4}
+                 & & $Q = W$ & 仅适用于纯电阻电路 \\
+                \cline{3-4}
+                 & & $\eta = \frac {Q_{\text{吸}}} {W} $ &  \\
+            \hline
+           \end{tabular} 
+        \end{table}
+
+        \begin{table}[H]
+            \centering
+            \caption*{电路中电流、电压、电阻、电功率的关系式}
+            \renewcommand{\arraystretch}{1.35}
+            \begin{tabular}{|c|c|c|}
+                %表头
+                \hline
+                & 串联 & 并联 \\
+                \hline
+                %电流
+                电流 & $I = I_1 = I_2 $ & $I = I_1 + I_2 $ \\
+                \hline
+                %电压
+                电压 & $U = U_1 + U_2 $ & $U = U_1 = U_2 $ \\
+                \hline
+                %电阻
+                电阻 & $R = R_1 + R_2 $ & $\frac{1}{R} = \frac{1}{R_1} + \frac{1}{R_2} $ \\
+                \hline
+                %电功率
+                电功率 & \multicolumn{2}{|c|}{$P = P_1 + P_2 $} \\
+                \hline
+            \end{tabular}
+        \end{table}
+
+    \newpage
+    \section{物理量单位表\textsuperscript{1}}
+    \footnotetext[1]{除°C外，均为国际制单位}
+        \begin{table}[H]
+            \centering
+            \renewcommand{\arraystretch}{1.35}
+            \begin{tabular}{|c|c|c|c|}
+                \hline
+                物理量 & 物理量符号 & 单位 & 符号 \\
+                \hline
+                路程/长度 & $s/l$ & 米 & m \\
+                时间 & $t$ & 秒 & s \\
+                速度 & $v$ & 米每秒 & m/s \\
+                频率 & - & 赫兹 & Hz \\
+                温度 & $T/t$ & 摄氏度 & °C \\
+                质量 & $m$ & 千克 & kg \\
+                体积 & $V$ & 立方米 & m\textsuperscript{3} \\
+                密度 & $\rho$ & 千克每立方米 & kg/m\textsuperscript{3} \\
+                力 & $F$ & 牛顿 & N \\
+                压强 & $p$ & 帕斯卡 & Pa \\
+                功 & $W$ & 焦耳 & J \\
+                功率 & $P$ & 瓦特 & W \\
+                比热容 & $c$ & 焦耳每千克摄氏度 & J/(kg·°C) \\
+                热量 & $Q$ & 焦耳 & J \\
+                热值 & $q$ & 焦耳每千克 & J/kg \\
+                电荷 & - & 库仑 & C \\
+                电流 & $I$ & 安培 & A \\
+                电压 & $U$ & 伏特 & V \\
+                电阻 & $R$ & 欧姆 & $\Omega$ \\
+                电能/电功 & $W$ & 焦耳 & J \\
+                电功率 & $P$ & 瓦特 & W \\
+                \hline
+            \end{tabular}
+        \end{table}
+
+    \newpage    
+    \section{常量表}
+        \begin{table}[H]
+            \centering
+            \renewcommand{\arraystretch}{1.35}
+            \begin{tabular}{|c|c|}
+                \hline
+                常量 & 值 \\
+                \hline
+                光速 & $\approx 3.0\times10^8$m/s \\
+                水的密度 & $1.0\times10^3$kg/m\textsuperscript{3} \\
+                重力常数 & 9.8N/kg,$\approx 10$N/kg \\
+                标准大气压 & $\approx 1.0\times10^5$Pa \\
+                水的比热容 & $4.2\times10^3$J/(kg·°C) \\
+                电子的电荷量 & $1.6\times10^{-19}$C \\
+                中国家庭电路电压 & 220V \\
+                \hline
+            \end{tabular}
+        \end{table}
+    \begin{flushright}
+        Bilibili@Tangemp0721\\
+        GitHub@mingliboy0721\\
+        Email:tangtaizong0721@outlook.com
+    \end{flushright}
+\end{document}
